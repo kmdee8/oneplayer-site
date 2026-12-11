@@ -1,0 +1,69 @@
+---
+permalink: /support/
+title: Support
+---
+
+# One Player: Support
+
+One Player plays live TV, movies and series from your own TV service on iPhone and Mac.
+It does not come with any channels or films: you sign in with the server address, username and password
+that your TV service gave you.
+
+## Getting started
+
+1. Open One Player.
+2. Want to look around first? Tap **Try the demo**. The demo is free and plays a few open films and test
+   channels, so you can try the player, tracks, subtitles and Continue Watching.
+3. To use your own service, enter the **server address**, **username** and **password** from your TV
+   service and tap **Sign in**. The first time, you'll be asked to unlock One Player (a one-time purchase).
+4. To leave the demo, go to **Settings → Leave demo**.
+
+## The one-time unlock
+
+- One purchase unlocks signing in to your own service on your iPhone and your Mac (same Apple Account).
+- It is shared with your family through Family Sharing.
+- No subscription.
+- New device or reinstalled? Use **Restore Purchases** in Settings or on the unlock screen.
+
+## Common questions
+
+**I can't sign in.**
+Check the server address (including `http://` or `https://` and any port number, for example
+`http://example.tv:8080`), the username and the password. These come from your TV service, not from us.
+If they work in another app but not here, go to Settings → Help → Debug log, tap Copy, and send it to us.
+Your password is never included in the log.
+
+**A channel or film won't play.**
+One Player plays what your service provides. If one item fails but others work, the problem is usually on
+the service's side. Try again later or ask your service.
+
+**Where do ratings come from?**
+From OMDb, if you add your own free or paid OMDb key in Settings. Without a key, no ratings are shown.
+
+**Do you sell channels or subscriptions?**
+No. One Player is only a player. You need your own TV service.
+
+**Can I download films to watch offline?**
+No. One Player streams from your service. It can, however, play video files you already have (see below).
+
+**Can I play my own video files?**
+Yes. On iPhone, tap the folder button in Library to pick a video from the Files app (On My iPhone, iCloud
+Drive, a USB drive or a network share), or share a video to One Player from Files. On the Mac, use
+File → Open Video… (⌘O), drag a video onto the window, or choose Open With → One Player in Finder.
+One Player remembers where you stopped.
+
+## Licences
+
+One Player uses VLCKit (libVLC), licensed under the GNU LGPL 2.1. The licence text is in the app under
+Settings → About → Acknowledgements. To relink One Player with a modified VLCKit, contact us and we will send
+the object files.
+
+The demo films are by the Blender Foundation and are licensed under Creative Commons Attribution
+(Big Buck Bunny, Sintel and Tears of Steel: CC BY 3.0; Elephants Dream: CC BY 2.5).
+
+## Contact
+
+Open an issue: https://github.com/kmdee8/oneplayer-site/issues (a free GitHub account is needed).
+Please don't include your password or server address in a public issue.
+
+Please include your device (iPhone or Mac), the app version (Settings → About) and, if you can, the debug log.
