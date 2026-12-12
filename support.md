@@ -15,7 +15,8 @@ that your TV service gave you.
 2. Want to look around first? Tap **Try the demo**. The demo is free and plays a few open films and test
    channels, so you can try the player, tracks, subtitles and Continue Watching.
 3. To use your own service, enter the **server address**, **username** and **password** from your TV
-   service and tap **Sign in**. The first time, you'll be asked to unlock One Player (a one-time purchase).
+   service and tap **Sign in**. The first time, you can start a free 7-day trial or unlock One Player (a
+   one-time purchase).
 4. To leave the demo, go to **Settings → Leave demo**.
 
 ## The one-time unlock
@@ -26,6 +27,12 @@ that your TV service gave you.
 - New device or reinstalled? Use **Restore Purchases** in Settings or on the unlock screen.
 
 ## Common questions
+
+**How does the free trial work?**
+Tap **Start 7-Day Free Trial** on the unlock screen. For 7 days you can sign in with your own service for
+free. There is no payment, and it doesn't renew or charge you. After 7 days, signing in with your own service
+needs the one-time unlock ($2.49). The trial is tied to your Apple Account, so it can be taken once, even
+after reinstalling. The demo is always free.
 
 **I can't sign in.**
 Check the server address (including `http://` or `https://` and any port number, for example
